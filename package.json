@@ -1,0 +1,8 @@
+{
+  "name": "makefun-diff-fast",
+  "version": "1.0.0",
+  "description": "makefun-diff 1.0.0's exact patch of { old, new }, computed faster: interned lines, typed-array Myers with recorded directions and a replayed edit script.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./solve.js"
+}
